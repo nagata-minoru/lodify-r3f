@@ -92,10 +92,10 @@ npm test
 ```bash
 # プロダクションビルド
 npm run build
-
-# GitHub Pages へデプロイ
-npm run deploy
 ```
+
+GitHub Pages へのデプロイは GitHub Actions (`.github/workflows/ci.yml`) が自動で行う。
+`main` に push されると、テストとビルドが通った後に `build/` の中身を公開する。
 
 ## `MyGltfLoader` の使い方
 
