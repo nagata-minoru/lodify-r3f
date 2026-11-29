@@ -10,7 +10,7 @@ export default defineConfig(({ command }) => ({
     port: 3000,
   },
   build: {
-    // gh-pages -d build でデプロイしているので、CRA と同じ出力先にする
+    // CRA 時代と同じ出力先。GitHub Actions もこのディレクトリを Pages に公開する
     outDir: 'build',
   },
   test: {
