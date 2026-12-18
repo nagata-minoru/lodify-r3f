@@ -1,5 +1,5 @@
 /// <reference types="vitest/config" />
-import { defineConfig } from 'vite';
+import { configDefaults, defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 
 // GitHub Pages ではサブパス /lodify-r3f/ で公開するため、ビルド時だけ base を変える
@@ -15,6 +15,7 @@ export default defineConfig(({ command }) => ({
   },
   test: {
     environment: 'jsdom',
+    exclude: [...configDefaults.exclude, '**/node_modules.noindex/**'],
     globals: true,
     setupFiles: './src/setupTests.ts',
   },
